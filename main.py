@@ -56,6 +56,8 @@ def audit(line: str) -> list[str]:
         problems.append("someone has to host these weekend plans")
     if not 10 <= len(line.split()) <= 20:
         problems.append("short enough to land before the pager goes off")
+    if "just making" not in line:
+        problems.append("the understatement carries it: 'just making'")
     return problems
 
 
